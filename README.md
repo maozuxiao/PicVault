@@ -37,19 +37,6 @@ https://raw.githubusercontent.com/maozuxiao/PicVault/main/<文件路径>
 - 自定义域名：`https://cdn.jsdelivr.net/gh/maozuxiao/PicVault`
 - Token 需要该仓库的 `contents` 写权限
 
-### 本机脚本
-
-```powershell
-$up = "C:\Users\streamax\.config\opencode\skills\image-bed-upload\scripts\upload.ps1"
-pwsh -NoProfile -File $up -Path "C:\path\to\shot.png" -Repo "maozuxiao/PicVault"
-```
-
-指定归档目录：
-
-```powershell
-pwsh -NoProfile -File $up -Path "C:\path\to\images" -Repo "maozuxiao/PicVault" -Prefix "reports/demo-20261226"
-```
-
 ## 注意事项
 
 - 单文件建议 ≤ 30 MB（GitHub Contents API 上限），硬上限 100 MB；大图先压缩或裁剪。
